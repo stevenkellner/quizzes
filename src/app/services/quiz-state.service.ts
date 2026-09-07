@@ -89,7 +89,7 @@ export class QuizStateService {
     readonly progressText = computed(() => {
         const v = this.view();
         const i18n = this.i18n();
-        if (v === 'start') return i18n.quiz.progress.start(this.maxQuestions());
+        if (v === 'start') return i18n.quiz.progress.start;
         if (v === 'select') return i18n.quiz.progress.select;
         if (v === 'question') {
             return i18n.quiz.progress.question(this.currentIndex() + 1, this.questions().length, this.score());

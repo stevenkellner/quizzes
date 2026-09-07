@@ -97,9 +97,9 @@ export interface Translations {
         // ── Progress bar ──────────────────────────────────────────────────────
         // The subtitle row inside the topbar; changes based on the active view.
         progress: {
-            // Displayed on the start view to prompt the user to choose a count.
-            // e.g. start(60) → "Anzahl der Fragen wählen (1–60)" / "Choose number of questions (1–60)"
-            start: (max: number) => string;
+            // Displayed on the start view as a general page description.
+            // e.g. "Quiz starten" / "Start Quiz"
+            start: string;
 
             // Static label shown on the select view.
             // e.g. "Fragen für das Quiz auswählen" / "Select questions for the quiz"

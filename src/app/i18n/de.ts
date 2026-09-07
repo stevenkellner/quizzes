@@ -31,7 +31,7 @@ export const de: Translations = {
     },
     quiz: {
         progress: {
-            start: max => `Anzahl der Fragen wählen (1–${max})`,
+            start: 'Quiz starten',
             select: 'Fragen für das Quiz auswählen',
             question: (c, t, s) => `Frage ${c} / ${t} | Punkte: ${s}`,
         },
